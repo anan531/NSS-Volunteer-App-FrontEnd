@@ -5,14 +5,21 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import AddVolun from './components/AddVolun'
 import ViewVol from './components/ViewVol'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <AddVolun/>
-      <ViewVol/>
+<BrowserRouter>
+<Routes>
+<Route path="/" element={<AddVolun/>}/>
+<Route path="/view" element={<ViewVol/>}/>
+
+</Routes>
+
+</BrowserRouter>
   
     </>
   )
