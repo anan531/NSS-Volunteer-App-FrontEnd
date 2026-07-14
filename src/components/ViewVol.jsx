@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
+import Navigation from './Navigation'
 
 const ViewVol = () => {
 
@@ -36,7 +37,7 @@ const[data,changeData] = useState([])
 
  return (
   <div>
-
+<Navigation/>
 <div className="container-fluid px-2 mt-4">
                <h1 className="text-center mb-4 text-info">Volunteer details</h1>
 
